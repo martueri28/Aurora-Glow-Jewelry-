@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurora Glow Jewelry</title>
+
+<!-- Fuentes estéticas -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --rosa-suave: #ffe7f3;
+        --rose-gold: #d89ca5;
+        --dorado: #e7c6a6;
+        --plateado: #d9d9d9;
+        --rosado-profundo: #b8507c;
+        --blanco: #ffffff;
+    }
+
+    body {
+        margin: 0;
+        background: linear-gradient(180deg, #fff8fc, #ffeef7);
+        font-family: 'Poppins', sans-serif;
+        color: #4a3c47;
+    }
+
+    header {
+        padding: 70px 20px;
+        text-align: center;
+        background: linear-gradient(120deg, #ffe2ef, #f8dfff, #ffe9d6);
+        border-bottom: 4px solid var(--rose-gold);
+    }
+
+    header h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 3.7rem;
+        letter-spacing: 1px;
+        color: var(--rosado-profundo);
+        text-shadow: 0 0 10px rgba(255, 204, 229, 0.7);
+    }
+
+    .separador {
+        width: 180px;
+        height: 3px;
+        background: linear-gradient(90deg, transparent, var(--rosado-profundo), transparent);
+        margin: 25px auto;
+        border-radius: 10px;
+    }
+
+    .titulo {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        color: var(--rosado-profundo);
+        text-align: center;
+        margin-top: 70px;
+        text-shadow: 0 2px 5px rgba(255, 180, 210, 0.5);
+    }
+
+    .seccion {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 40px;
+        background: var(--rosa-suave);
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        border: 2px solid #f8bad0;
+        backdrop-filter: blur(4px);
+        text-align: center;
+    }
+
+    .carousel {
+        max-width: 880px;
+        margin: 40px auto;
+        border-radius: 20px;
+        padding: 50px;
+        background: linear-gradient(135deg, #ffe7f3, #fff0f7);
+        text-align: center;
+        font-size: 5rem;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+        border: 2px solid var(--rose-gold);
+    }
+
+    .carrusel-item { display: none; }
+
+    .catalogo {
+        display: grid;
+        gap: 25px;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .item {
+        padding: 25px;
+        background: #fff0f7;
+        border-radius: 16px;
+        text-align: center;
+        font-size: 4rem;
+        border: 2px solid #f3c4d7;
+        box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+        transition: transform .2s ease;
+    }
+
+    .item:hover {
+        transform: scale(1.05);
+    }
+
+    .item h3 {
+        margin-top: 15px;
+        font-family: "Playfair Display", serif;
+        color: #af4d73;
+        font-size: 1.3rem;
+    }
+
+    footer {
+        background: #ffd8e7;
+        padding: 40px;
+        text-align: center;
+        border-top: 3px solid var(--rose-gold);
+    }
+
+    footer p {
+        color: #8f4863;
+        font-size: 1.1rem;
+    }
+
+    .redes a {
+        margin: 0 10px;
+        font-weight: bold;
+        color: #aa5276;
+        text-decoration: none;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>✨ Aurora Glow Jewelry ✨</h1>
+    <p>Accesorios modernos con esencia elegante y femenina.</p>
+</header>
+
+<div class="separador"></div>
+
+<!-- Carrusel -->
+<div class="carousel">
+    <div class="carrusel-item">💎✨💍</div>
+    <div class="carrusel-item">🌙💫📿</div>
+    <div class="carrusel-item">⭐💖✨</div>
+</div>
+
+<!-- OFERTAS -->
+<h2 class="titulo">💝 Ofertas Especiales</h2>
+<section class="seccion">
+    <p>✨ 30% OFF en la colección Rose Glow</p>
+    <p>💛 20% OFF en Golden Aura Week</p>
+    <p>💕 Combo “Aesthetic Pack”: 2 accesorios por $6.500 ARS</p>
+    <p>📦 Envío gratis desde $15.000 ARS</p>
+    <p>🎁 10% OFF adicional pagando con transferencia</p>
+</section>
+
+<!-- CATEGORÍAS -->
+<h2 class="titulo">🎀 Categorías</h2>
+<section class="seccion">
+    <p style="font-size:1.2rem; line-height:2;">
+        💎 Collares modernos y elegantes <br>
+        📿 Pulseras minimalistas <br>
+        💍 Anillos finos estilo glam <br>
+        ✨ Aretes plateados/dorados <br>
+        🌙 Accesorios nocturnos aesthetic <br>
+        🎁 Gift Cards digitales <br>
+        ✨ Sets combinados (collar + aretes) <br>
+    </p>
+</section>
+
+<!-- CATÁLOGO -->
+<h2 class="titulo">🌟 Catálogo Destacado</h2>
+<section class="seccion catalogo">
+
+    <div class="item">💖
+        <h3>Collar Rose Glow</h3>
+        <p>$4.500 ARS</p>
+    </div>
+
+    <div class="item">⭐
+        <h3>Aretes Silver Star</h3>
+        <p>$3.200 ARS</p>
+    </div>
+
+    <div class="item">💍
+        <h3>Anillo Golden Aura</h3>
+        <p>$3.000 ARS</p>
+    </div>
+
+    <div class="item">✨
+        <h3>Pulsera Shine Line</h3>
+        <p>$4.000 ARS</p>
+    </div>
+
+    <div class="item">🌙
+        <h3>Collar Moonlight</h3>
+        <p>$5.200 ARS</p>
+    </div>
+
+    <div class="item">💗
+        <h3>Set Romantic Glow (2 piezas)</h3>
+        <p>$7.900 ARS</p>
+    </div>
+
+    <div class="item">🎁
+        <h3>Gift Card Digital</h3>
+        <p>$3.000 / $5.000 / $10.000 ARS</p>
+    </div>
+
+    <div class="item">💫
+        <h3>Aretes Crystal Drop</h3>
+        <p>$3.600 ARS</p>
+    </div>
+
+</section>
+
+<!-- NUEVOS LANZAMIENTOS -->
+<h2 class="titulo">🔥 Nuevos Lanzamientos</h2>
+<section class="seccion">
+    <p>✨ Colección *Golden Season 2025*</p>
+    <p>💎 Anillos *Crystal Glow Ultra*</p>
+    <p>🌙 *Moon Shine Edition II* – Edición limitada</p>
+    <p>💗 *Rose Pearl Line* (nacarado + rose gold)</p>
+</section>
+
+<!-- SOBRE -->
+<h2 class="titulo">🌸 Sobre Aurora Glow</h2>
+<section class="seccion">
+    <p>
+        Aurora Glow Jewelry está creada para jóvenes que aman lo moderno, glam y elegante.  
+        Cada diseño fusiona tonos rosados, dorados y plateados para un look aesthetic perfecto.  
+        Trabajamos con materiales resistentes al agua y pensados para el uso diario.
+    </p>
+</section>
+
+<!-- TESTIMONIOS -->
+<h2 class="titulo">💬 Opiniones</h2>
+<section class="seccion">
+    <p>“Super aesthetic, combina con mis outfits” – Julieta ⭐⭐⭐⭐⭐</p>
+    <p>“La calidad y brillo son increíbles” – Mica ✨</p>
+    <p>“Súper delicados y modernos” – Alma 💖</p>
+</section>
+
+<!-- CONTACTO CENTRADO -->
+<h2 class="titulo">📞 Contacto</h2>
+<section class="seccion">
+    <p>Email: <strong>auroraglow.jewelry@gmail.com</strong></p>
+    <p>WhatsApp: <strong>+54 11 5678 2345</strong></p>
+    <p>Instagram: <strong>@auroraglow.joyas</strong></p>
+</section>
+
+<footer>
+    <p>© 2025 Aurora Glow Jewelry</p>
+    <div class="redes">
+        <a href="#">Instagram</a> |
+        <a href="#">TikTok</a> |
+        <a href="#">Facebook</a>
+    </div>
+</footer>
+
+<script>
+    let index = 0;
+    const items = document.querySelectorAll('.carrusel-item');
+
+    function cambiar() {
+        items.forEach(i => i.style.display = "none");
+        items[index].style.display = "block";
+        index = (index + 1) % items.length;
+    }
+
+    cambiar();
+    setInterval(cambiar, 2600);
+</script>
+
+</body>
+</html>
